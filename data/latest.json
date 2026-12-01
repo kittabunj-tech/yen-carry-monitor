@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T17:39:40+07:00",
+  "generated_at": "2026-12-01T19:00:22+07:00",
   "data_as_of": "2026-12-01T00:00:00",
   "schema_version": "1.0",
   "cusi": {
-    "value": 49.9,
+    "value": 48.7,
     "level": "WATCH",
     "level_color": "#d29922",
     "level_emoji": "🟡",
-    "change_1d": 1.4,
+    "change_1d": 0.1,
     "as_of": "2026-12-01",
     "weights": {
       "jpy_momentum": 0.2,
@@ -22,64 +22,64 @@
     },
     "components": {
       "audjpy_drawdown": {
-        "z": 2.354,
+        "z": 2.229,
         "weight": 0.15,
-        "contribution": 0.3532,
-        "share_pct": 37.0
+        "contribution": 0.3343,
+        "share_pct": 34.3
       },
       "mxnjpy_drawdown": {
-        "z": 2.444,
+        "z": 2.42,
         "weight": 0.05,
-        "contribution": 0.1222,
-        "share_pct": 12.8
+        "contribution": 0.121,
+        "share_pct": 12.4
       },
       "nikkei_momentum": {
         "z": -0.67,
         "weight": 0.05,
         "contribution": -0.0335,
-        "share_pct": 3.5
+        "share_pct": 3.4
       },
       "jpy_momentum": {
-        "z": -0.373,
+        "z": -0.394,
         "weight": 0.2,
-        "contribution": -0.0746,
-        "share_pct": 7.8
-      },
-      "vix": {
-        "z": -0.53,
-        "weight": 0.15,
-        "contribution": -0.0795,
-        "share_pct": 8.3
+        "contribution": -0.0787,
+        "share_pct": 8.1
       },
       "fx_realized_vol": {
-        "z": -1.032,
+        "z": -1.025,
         "weight": 0.1,
-        "contribution": -0.1032,
-        "share_pct": 10.8
+        "contribution": -0.1025,
+        "share_pct": 10.5
+      },
+      "vix": {
+        "z": -0.777,
+        "weight": 0.15,
+        "contribution": -0.1165,
+        "share_pct": 12.0
       },
       "cot_positioning": {
         "z": -1.875,
         "weight": 0.1,
         "contribution": -0.1875,
-        "share_pct": 19.7
+        "share_pct": 19.2
       }
     }
   },
   "indicators": {
     "usdjpy": {
-      "last": 159.76,
-      "chg_1d_pct": 0.12,
-      "chg_5d_pct": 0.47,
-      "z_5d": 0.37
+      "last": 159.797,
+      "chg_1d_pct": 0.15,
+      "chg_5d_pct": 0.5,
+      "z_5d": 0.39
     },
     "audjpy": {
-      "last": 106.172,
-      "chg_1d_pct": 0.1,
-      "dd_from_20d_high_pct": -4.27
+      "last": 106.35,
+      "chg_1d_pct": 0.27,
+      "dd_from_20d_high_pct": -4.1
     },
     "jgb10y": {
-      "last": 2.704,
-      "chg_5d_bps": -21.2,
+      "last": 2.71,
+      "chg_5d_bps": -12.8,
       "source": "MOF"
     },
     "us10y": {
@@ -87,20 +87,20 @@
       "chg_5d_bps": 1.1
     },
     "spread_us_jp": {
-      "last": 2.219,
-      "chg_20d_bps": 14.2,
-      "z": 1.82
+      "last": 2.213,
+      "chg_20d_bps": 13.6,
+      "z": 1.78
     },
     "vix": {
-      "last": 21.18,
-      "chg_5d": -5.18,
-      "percentile_3y": 86.1
+      "last": 20.35,
+      "chg_5d": -6.01,
+      "percentile_3y": 82.4
     },
     "move": {
       "last": 94.37
     },
     "fx_vol": {
-      "realized_10d": 3.17,
+      "realized_10d": 3.2,
       "atr_pct_14": 0.5,
       "vol_of_vol": 1.13,
       "percentile_3y": 7.0
@@ -110,8 +110,8 @@
       "chg_5d_pct": 2.92
     },
     "mxnjpy": {
-      "last": 8.128,
-      "dd_from_20d_high_pct": -6.14
+      "last": 8.132,
+      "dd_from_20d_high_pct": -6.09
     },
     "cot_jpy": {
       "net_position": 116317,
@@ -122,16 +122,16 @@
       "available_from": "2026-11-20"
     },
     "dxy": {
-      "last": 104.123,
-      "chg_5d_pct": -0.19
+      "last": 104.202,
+      "chg_5d_pct": -0.11
     },
     "gold": {
-      "last": 3679.5,
-      "chg_5d_pct": 0.77
+      "last": 3688.3,
+      "chg_5d_pct": 1.01
     },
     "btc": {
-      "last": 61121.31,
-      "chg_5d_pct": 1.04
+      "last": 61182.63,
+      "chg_5d_pct": 1.14
     },
     "ndx": {
       "last": 27065.43,
@@ -146,12 +146,17 @@
       "chg_5d_bps": null
     },
     "fx_implied": {
-      "iv_atm_1m_pct": 8.19,
-      "rr_25d_pct": -3.49,
-      "expiry": "2026-12-18",
-      "asof_date": "2026-11-28",
-      "source": "history_cache",
-      "quality": "cached"
+      "n_calls_used": 25,
+      "n_puts_used": 9,
+      "iv_atm_1m_pct": 8.74,
+      "rr_25d_pct": -3.18,
+      "rr_convention": "usdjpy (ติดลบ = hedge เยนแข็งแพง)",
+      "quality": "ok",
+      "source": "FXY_options_yahoo",
+      "expiry": "2027-01-15",
+      "dte_days": 45,
+      "spot": 57.44,
+      "asof": "2026-12-01T12:00:22+00:00"
     }
   },
   "alerts": [],
@@ -162,7 +167,7 @@
     "stale": [],
     "tickers_ok": 13,
     "tickers_total": 13,
-    "indicator_rows": 1493
+    "indicator_rows": 1491
   },
   "events": {
     "risk_active": false,
@@ -216,8 +221,8 @@
       }
     ],
     "sources": {
-      "boj": "cache",
-      "fomc": "cache",
+      "boj": "scrape",
+      "fomc": "scrape",
       "jp_cpi": "rule+overrides"
     }
   },
@@ -226,19 +231,19 @@
       "jpy_momentum_1h": {
         "z": -0.137,
         "bar_time": "2026-12-01T10:00:00+00:00",
-        "age_hours": 0.7,
+        "age_hours": 2.0,
         "bars": 509
       },
       "vix_1h": {
         "z": -0.78,
         "bar_time": "2026-12-01T10:00:00+00:00",
-        "age_hours": 0.7,
+        "age_hours": 2.0,
         "bars": 289
       },
       "fx_vol_1h": {
         "z": -0.525,
         "bar_time": "2026-12-01T10:00:00+00:00",
-        "age_hours": 0.7,
+        "age_hours": 2.0,
         "bars": 509
       }
     },
@@ -249,7 +254,7 @@
       "fx_vol_1h": 0.22
     },
     "as_of": "2026-12-01T10:00:00+00:00",
-    "computed_at": "2026-12-01T10:39:40+00:00",
+    "computed_at": "2026-12-01T12:00:22+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
     "value": 42.8,
