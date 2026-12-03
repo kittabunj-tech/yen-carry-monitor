@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "ts": "2026-07-23T17:41:23+00:00",
-      "type": "level_change",
-      "from": "WATCH",
-      "to": "CALM",
-      "value": 39.1,
-      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 39.1)"
-    },
-    {
       "ts": "2026-07-23T23:05:44+00:00",
       "type": "level_change",
       "from": "CALM",
@@ -799,6 +791,14 @@
       "to": "WATCH",
       "value": 59.8,
       "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 59.8)"
+    },
+    {
+      "ts": "2026-12-03T22:13:46+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "CALM",
+      "value": 39.7,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 39.7)"
     }
   ]
 }

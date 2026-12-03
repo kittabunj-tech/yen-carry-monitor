@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T18:16:25+07:00",
+  "generated_at": "2026-12-04T05:13:45+07:00",
   "data_as_of": "2026-12-03T00:00:00",
   "schema_version": "1.0",
   "cusi": {
-    "value": 43.6,
-    "level": "WATCH",
-    "level_color": "#d29922",
-    "level_emoji": "🟡",
-    "change_1d": 3.3,
+    "value": 39.7,
+    "level": "CALM",
+    "level_color": "#3fb950",
+    "level_emoji": "🟢",
+    "change_1d": -1.7,
     "as_of": "2026-12-03",
     "weights": {
       "jpy_momentum": 0.2,
@@ -22,96 +22,102 @@
     },
     "components": {
       "audjpy_drawdown": {
-        "z": 1.052,
+        "z": 1.006,
         "weight": 0.15,
-        "contribution": 0.1578,
-        "share_pct": 18.8
+        "contribution": 0.1509,
+        "share_pct": 12.3
       },
       "mxnjpy_drawdown": {
-        "z": 2.162,
+        "z": 2.3,
         "weight": 0.05,
-        "contribution": 0.1081,
-        "share_pct": 12.9
+        "contribution": 0.115,
+        "share_pct": 9.4
+      },
+      "move": {
+        "z": 1.06,
+        "weight": 0.05,
+        "contribution": 0.053,
+        "share_pct": 4.3
       },
       "fx_realized_vol": {
-        "z": -0.573,
+        "z": -0.639,
         "weight": 0.1,
-        "contribution": -0.0573,
-        "share_pct": 6.8
-      },
-      "nikkei_momentum": {
-        "z": -1.744,
-        "weight": 0.05,
-        "contribution": -0.0872,
-        "share_pct": 10.4
-      },
-      "vix": {
-        "z": -0.798,
-        "weight": 0.15,
-        "contribution": -0.1198,
-        "share_pct": 14.3
+        "contribution": -0.0639,
+        "share_pct": 5.2
       },
       "jpy_momentum": {
-        "z": -0.6,
+        "z": -0.83,
         "weight": 0.2,
-        "contribution": -0.1201,
-        "share_pct": 14.3
+        "contribution": -0.1661,
+        "share_pct": 13.5
       },
       "cot_positioning": {
         "z": -1.875,
         "weight": 0.1,
         "contribution": -0.1875,
-        "share_pct": 22.4
+        "share_pct": 15.3
+      },
+      "vix": {
+        "z": -1.356,
+        "weight": 0.15,
+        "contribution": -0.2034,
+        "share_pct": 16.6
+      },
+      "spread_compression": {
+        "z": -1.92,
+        "weight": 0.15,
+        "contribution": -0.288,
+        "share_pct": 23.5
       }
     }
   },
   "indicators": {
     "usdjpy": {
-      "last": 160.38,
-      "chg_1d_pct": -0.21,
-      "chg_5d_pct": 0.73,
-      "z_5d": 0.6
+      "last": 160.794,
+      "chg_1d_pct": 0.05,
+      "chg_5d_pct": 0.99,
+      "z_5d": 0.83
     },
     "audjpy": {
-      "last": 106.377,
-      "chg_1d_pct": -0.05,
-      "dd_from_20d_high_pct": -2.68
+      "last": 106.441,
+      "chg_1d_pct": 0.01,
+      "dd_from_20d_high_pct": -2.63
     },
     "jgb10y": {
-      "last": 2.724,
-      "chg_5d_bps": -5.7,
+      "last": 2.783,
+      "chg_5d_bps": 7.0,
       "source": "MOF"
     },
     "us10y": {
       "last": 5.076,
-      "chg_5d_bps": 17.2
+      "chg_5d_bps": 22.8
     },
     "spread_us_jp": {
-      "last": 2.352,
-      "chg_20d_bps": 31.3,
-      "z": 2.7
+      "last": 2.293,
+      "chg_20d_bps": 26.2,
+      "z": 2.3
     },
     "vix": {
-      "last": 20.38,
-      "chg_5d": -6.42,
-      "percentile_3y": 82.8
+      "last": 18.46,
+      "chg_5d": -8.34,
+      "percentile_3y": 71.0
     },
     "move": {
-      "last": 89.43
+      "last": 92.72
     },
     "fx_vol": {
-      "realized_10d": 4.78,
-      "atr_pct_14": 0.56,
+      "realized_10d": 4.54,
+      "atr_pct_14": 0.57,
       "vol_of_vol": 0.99,
-      "percentile_3y": 16.3
+      "percentile_3y": 14.9
     },
     "nikkei": {
-      "last": 61609.9,
-      "chg_5d_pct": 7.15
+      "last": 60632.73,
+      "chg_5d_pct": 6.35
     },
     "mxnjpy": {
-      "last": 8.163,
-      "dd_from_20d_high_pct": -5.74
+      "last": 8.14,
+      "dd_from_20d_high_pct": -6.0
     },
     "cot_jpy": {
       "net_position": 116317,
@@ -122,39 +128,205 @@
       "available_from": "2026-11-20"
     },
     "dxy": {
-      "last": 104.85,
-      "chg_5d_pct": 1.14
+      "last": 105.044,
+      "chg_5d_pct": 1.33
     },
     "gold": {
-      "last": 3762.0,
-      "chg_5d_pct": 6.4
+      "last": 3758.8,
+      "chg_5d_pct": 6.31
     },
     "btc": {
-      "last": 52809.08,
-      "chg_5d_pct": -10.98
+      "last": 53724.89,
+      "chg_5d_pct": -9.43
     },
     "ndx": {
-      "last": 27367.56,
-      "chg_5d_pct": 4.4
+      "last": 27610.99,
+      "chg_5d_pct": 6.0
     },
     "spx": {
-      "last": 7401.26,
-      "chg_5d_pct": 2.78
+      "last": 7405.98,
+      "chg_5d_pct": 3.11
     },
     "us2y": {
       "last": 4.832,
       "chg_5d_bps": null
     },
     "fx_implied": {
-      "iv_atm_1m_pct": 8.74,
-      "rr_25d_pct": -4.19,
+      "n_calls_used": 24,
+      "n_puts_used": 8,
+      "iv_atm_1m_pct": 8.7,
+      "rr_25d_pct": -4.95,
+      "rr_convention": "usdjpy (ติดลบ = hedge เยนแข็งแพง)",
+      "quality": "ok",
+      "source": "FXY_options_yahoo",
       "expiry": "2027-01-15",
-      "asof_date": "2026-12-02",
-      "source": "history_cache",
-      "quality": "cached"
+      "dte_days": 43,
+      "spot": 56.97,
+      "asof": "2026-12-03T22:13:45+00:00"
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "ts": "2026-09-25T01:44:39+00:00",
+      "type": "level_change",
+      "from": "CALM",
+      "to": "WATCH",
+      "value": 47.0,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก CALM เป็น WATCH (CUSI 47.0)"
+    },
+    {
+      "ts": "2026-09-26T07:25:59+00:00",
+      "type": "jump",
+      "from": "WATCH",
+      "to": "WATCH",
+      "value": 57.1,
+      "reason": "CUSI เปลี่ยน +14.7 จุดใน 1 วัน (เกินเกณฑ์ 10)"
+    },
+    {
+      "ts": "2026-10-05T14:24:23+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "CALM",
+      "value": 37.6,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 37.6)"
+    },
+    {
+      "ts": "2026-10-05T21:57:21+00:00",
+      "type": "level_change",
+      "from": "CALM",
+      "to": "WATCH",
+      "value": 44.2,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก CALM เป็น WATCH (CUSI 44.2)"
+    },
+    {
+      "ts": "2026-11-07T02:40:15+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "STRESS",
+      "value": 61.3,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก WATCH เป็น STRESS (CUSI 61.3)"
+    },
+    {
+      "ts": "2026-11-07T08:37:17+00:00",
+      "type": "level_change",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 45.9,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 45.9)"
+    },
+    {
+      "ts": "2026-11-07T08:37:17+00:00",
+      "type": "jump",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 45.9,
+      "reason": "CUSI เปลี่ยน -15.4 จุดใน 1 วัน (เกินเกณฑ์ 10)"
+    },
+    {
+      "ts": "2026-11-13T03:30:49+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "CALM",
+      "value": 38.2,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 38.2)"
+    },
+    {
+      "ts": "2026-11-13T07:46:55+00:00",
+      "type": "level_change",
+      "from": "CALM",
+      "to": "WATCH",
+      "value": 40.3,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก CALM เป็น WATCH (CUSI 40.3)"
+    },
+    {
+      "ts": "2026-11-14T03:02:10+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "CALM",
+      "value": 38.4,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 38.4)"
+    },
+    {
+      "ts": "2026-11-16T06:08:28+00:00",
+      "type": "level_change",
+      "from": "CALM",
+      "to": "WATCH",
+      "value": 48.7,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก CALM เป็น WATCH (CUSI 48.7)"
+    },
+    {
+      "ts": "2026-11-19T18:09:44+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "STRESS",
+      "value": 60.5,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก WATCH เป็น STRESS (CUSI 60.5)"
+    },
+    {
+      "ts": "2026-11-24T07:01:44+00:00",
+      "type": "level_change",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 58.9,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 58.9)"
+    },
+    {
+      "ts": "2026-11-24T15:42:19+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "STRESS",
+      "value": 64.1,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก WATCH เป็น STRESS (CUSI 64.1)"
+    },
+    {
+      "ts": "2026-11-25T05:35:34+00:00",
+      "type": "level_change",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 59.8,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 59.8)"
+    },
+    {
+      "ts": "2026-11-25T09:44:23+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "STRESS",
+      "value": 65.5,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก WATCH เป็น STRESS (CUSI 65.5)"
+    },
+    {
+      "ts": "2026-11-26T02:44:18+00:00",
+      "type": "level_change",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 58.4,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 58.4)"
+    },
+    {
+      "ts": "2026-11-26T12:12:30+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "STRESS",
+      "value": 60.0,
+      "reason": "ระดับ CUSI เปลี่ยนขึ้นจาก WATCH เป็น STRESS (CUSI 60.0)"
+    },
+    {
+      "ts": "2026-11-26T22:13:42+00:00",
+      "type": "level_change",
+      "from": "STRESS",
+      "to": "WATCH",
+      "value": 59.8,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก STRESS เป็น WATCH (CUSI 59.8)"
+    },
+    {
+      "ts": "2026-12-03T22:13:46+00:00",
+      "type": "level_change",
+      "from": "WATCH",
+      "to": "CALM",
+      "value": 39.7,
+      "reason": "ระดับ CUSI เปลี่ยนลงจาก WATCH เป็น CALM (CUSI 39.7)"
+    }
+  ],
   "data_quality": {
     "jgb_source": "MOF",
     "jgb_is_proxy": false,
@@ -218,8 +390,8 @@
       }
     ],
     "sources": {
-      "boj": "cache",
-      "fomc": "cache",
+      "boj": "scrape",
+      "fomc": "scrape",
       "jp_cpi": "rule+overrides"
     }
   },
@@ -228,19 +400,19 @@
       "jpy_momentum_1h": {
         "z": 2.298,
         "bar_time": "2026-12-03T11:00:00+00:00",
-        "age_hours": 0.3,
+        "age_hours": 11.2,
         "bars": 523
       },
       "vix_1h": {
         "z": -0.22,
         "bar_time": "2026-12-03T11:00:00+00:00",
-        "age_hours": 0.3,
+        "age_hours": 11.2,
         "bars": 301
       },
       "fx_vol_1h": {
         "z": 0.807,
         "bar_time": "2026-12-03T11:00:00+00:00",
-        "age_hours": 0.3,
+        "age_hours": 11.2,
         "bars": 523
       }
     },
@@ -251,7 +423,7 @@
       "fx_vol_1h": 0.22
     },
     "as_of": "2026-12-03T11:00:00+00:00",
-    "computed_at": "2026-12-03T11:16:25+00:00",
+    "computed_at": "2026-12-03T22:13:45+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
     "value": 69.0,

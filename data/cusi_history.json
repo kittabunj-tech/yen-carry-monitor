@@ -24,11 +24,6 @@
   ],
   "history": [
     {
-      "date": "2023-11-03",
-      "value": 47.8,
-      "level": "WATCH"
-    },
-    {
       "date": "2023-11-06",
       "value": 49.6,
       "level": "WATCH"
@@ -50,7 +45,7 @@
     },
     {
       "date": "2023-11-10",
-      "value": 47.5,
+      "value": 45.5,
       "level": "WATCH"
     },
     {
@@ -70,7 +65,7 @@
     },
     {
       "date": "2023-11-16",
-      "value": 43.3,
+      "value": 46.9,
       "level": "WATCH"
     },
     {
@@ -4020,8 +4015,13 @@
     },
     {
       "date": "2026-12-02",
-      "value": 40.3,
+      "value": 41.4,
       "level": "WATCH"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 39.7,
+      "level": "CALM"
     }
   ]
 }
