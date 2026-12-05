@@ -1,13 +1,6 @@
 {
   "reports": [
     {
-      "report_date": "2022-11-01",
-      "available_from": "2022-11-04",
-      "net_speculative": -77620,
-      "noncomm_long": 40460,
-      "noncomm_short": 118080
-    },
-    {
       "report_date": "2022-11-08",
       "available_from": "2022-11-11",
       "net_speculative": -75258,
@@ -1483,6 +1476,20 @@
       "net_speculative": 116317,
       "noncomm_long": 258756,
       "noncomm_short": 142439
+    },
+    {
+      "report_date": "2026-11-24",
+      "available_from": "2026-11-27",
+      "net_speculative": 139718,
+      "noncomm_long": 272624,
+      "noncomm_short": 132906
+    },
+    {
+      "report_date": "2026-12-01",
+      "available_from": "2026-12-04",
+      "net_speculative": 90615,
+      "noncomm_long": 230603,
+      "noncomm_short": 139988
     }
   ]
 }
