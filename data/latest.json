@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T03:14:53+07:00",
-  "data_as_of": "2026-12-08T00:00:00",
+  "generated_at": "2026-12-09T12:30:53+07:00",
+  "data_as_of": "2026-12-09T00:00:00",
   "schema_version": "1.0",
   "cusi": {
     "value": 53.0,
     "level": "WATCH",
     "level_color": "#d29922",
     "level_emoji": "🟡",
-    "change_1d": 1.9,
-    "as_of": "2026-12-08",
+    "change_1d": -1.8,
+    "as_of": "2026-12-09",
     "weights": {
       "jpy_momentum": 0.2,
       "audjpy_drawdown": 0.15,
@@ -22,66 +22,54 @@
     },
     "components": {
       "audjpy_drawdown": {
-        "z": 1.414,
+        "z": 1.233,
         "weight": 0.15,
-        "contribution": 0.212,
-        "share_pct": 24.4
+        "contribution": 0.185,
+        "share_pct": 32.5
       },
       "mxnjpy_drawdown": {
-        "z": 2.64,
+        "z": 2.487,
         "weight": 0.05,
-        "contribution": 0.132,
-        "share_pct": 15.2
+        "contribution": 0.1244,
+        "share_pct": 21.8
       },
-      "vix": {
-        "z": 0.799,
-        "weight": 0.15,
-        "contribution": 0.1198,
-        "share_pct": 13.8
-      },
-      "move": {
-        "z": 1.094,
+      "nikkei_momentum": {
+        "z": 0.695,
         "weight": 0.05,
-        "contribution": 0.0547,
-        "share_pct": 6.3
-      },
-      "spread_compression": {
-        "z": 0.013,
-        "weight": 0.15,
-        "contribution": 0.0019,
-        "share_pct": 0.2
-      },
-      "fx_realized_vol": {
-        "z": -0.876,
-        "weight": 0.1,
-        "contribution": -0.0876,
-        "share_pct": 10.1
+        "contribution": 0.0347,
+        "share_pct": 6.1
       },
       "jpy_momentum": {
-        "z": -0.583,
+        "z": -0.072,
         "weight": 0.2,
-        "contribution": -0.1166,
-        "share_pct": 13.4
+        "contribution": -0.0145,
+        "share_pct": 2.5
+      },
+      "fx_realized_vol": {
+        "z": -0.676,
+        "weight": 0.1,
+        "contribution": -0.0676,
+        "share_pct": 11.9
       },
       "cot_positioning": {
         "z": -1.434,
         "weight": 0.1,
         "contribution": -0.1434,
-        "share_pct": 16.5
+        "share_pct": 25.2
       }
     }
   },
   "indicators": {
     "usdjpy": {
-      "last": 160.773,
-      "chg_1d_pct": 0.02,
-      "chg_5d_pct": 0.73,
-      "z_5d": 0.58
+      "last": 160.959,
+      "chg_1d_pct": 0.39,
+      "chg_5d_pct": 0.15,
+      "z_5d": 0.07
     },
     "audjpy": {
-      "last": 105.82,
-      "chg_1d_pct": -0.04,
-      "dd_from_20d_high_pct": -3.18
+      "last": 106.055,
+      "chg_1d_pct": 0.56,
+      "dd_from_20d_high_pct": -2.96
     },
     "jgb10y": {
       "last": 2.771,
@@ -98,26 +86,26 @@
       "z": 1.86
     },
     "vix": {
-      "last": 21.67,
-      "chg_5d": 2.41,
-      "percentile_3y": 87.0
+      "last": 21.83,
+      "chg_5d": 2.57,
+      "percentile_3y": 87.6
     },
     "move": {
-      "last": 93.55
+      "last": 93.51
     },
     "fx_vol": {
-      "realized_10d": 3.67,
-      "atr_pct_14": 0.54,
-      "vol_of_vol": 1.05,
-      "percentile_3y": 9.5
+      "realized_10d": 4.37,
+      "atr_pct_14": 0.53,
+      "vol_of_vol": 1.02,
+      "percentile_3y": 14.3
     },
     "nikkei": {
-      "last": 59623.36,
-      "chg_5d_pct": -0.74
+      "last": 59315.5,
+      "chg_5d_pct": -2.17
     },
     "mxnjpy": {
-      "last": 8.067,
-      "dd_from_20d_high_pct": -6.84
+      "last": 8.086,
+      "dd_from_20d_high_pct": -6.63
     },
     "cot_jpy": {
       "net_position": 90615,
@@ -128,24 +116,24 @@
       "available_from": "2026-12-04"
     },
     "dxy": {
-      "last": 104.735,
-      "chg_5d_pct": 0.01
+      "last": 104.749,
+      "chg_5d_pct": -0.09
     },
     "gold": {
-      "last": 3786.3,
-      "chg_5d_pct": 4.37
+      "last": 3790.0,
+      "chg_5d_pct": 3.0
     },
     "btc": {
-      "last": 47699.2,
-      "chg_5d_pct": -9.59
+      "last": 47586.12,
+      "chg_5d_pct": -9.81
     },
     "ndx": {
-      "last": 26710.53,
-      "chg_5d_pct": -2.95
+      "last": 26691.38,
+      "chg_5d_pct": -3.02
     },
     "spx": {
-      "last": 7261.64,
-      "chg_5d_pct": -1.93
+      "last": 7257.08,
+      "chg_5d_pct": -1.99
     },
     "us2y": {
       "last": 4.832,
@@ -170,7 +158,7 @@
     ],
     "tickers_ok": 13,
     "tickers_total": 13,
-    "indicator_rows": 1491
+    "indicator_rows": 1492
   },
   "events": {
     "risk_active": true,
@@ -203,7 +191,7 @@
         "date": "2026-12-18",
         "approx": false,
         "source": "boj",
-        "days_until": 9
+        "days_until": 8
       },
       {
         "type": "jp_cpi",
@@ -212,7 +200,7 @@
         "date": "2026-12-18",
         "approx": true,
         "source": "rule:third_friday",
-        "days_until": 10
+        "days_until": 9
       },
       {
         "type": "jp_cpi",
@@ -221,7 +209,7 @@
         "date": "2027-01-15",
         "approx": true,
         "source": "rule:third_friday",
-        "days_until": 38
+        "days_until": 37
       },
       {
         "type": "boj_mpm",
@@ -230,7 +218,7 @@
         "date": "2027-01-22",
         "approx": false,
         "source": "boj",
-        "days_until": 44
+        "days_until": 43
       }
     ],
     "sources": {
@@ -242,22 +230,22 @@
   "cusi_lite": {
     "components": {
       "jpy_momentum_1h": {
-        "z": -0.61,
-        "bar_time": "2026-12-08T20:00:00+00:00",
-        "age_hours": 0.2,
-        "bars": 518
+        "z": -0.415,
+        "bar_time": "2026-12-09T05:00:00+00:00",
+        "age_hours": 0.5,
+        "bars": 522
       },
       "vix_1h": {
-        "z": -0.327,
-        "bar_time": "2026-12-08T19:00:00+00:00",
-        "age_hours": 1.2,
-        "bars": 298
+        "z": -0.3,
+        "bar_time": "2026-12-08T21:00:00+00:00",
+        "age_hours": 8.5,
+        "bars": 300
       },
       "fx_vol_1h": {
-        "z": -1.296,
-        "bar_time": "2026-12-08T20:00:00+00:00",
-        "age_hours": 0.2,
-        "bars": 518
+        "z": -1.059,
+        "bar_time": "2026-12-09T05:00:00+00:00",
+        "age_hours": 0.5,
+        "bars": 522
       }
     },
     "stale": [],
@@ -266,14 +254,14 @@
       "vix_1h": 0.33,
       "fx_vol_1h": 0.22
     },
-    "as_of": "2026-12-08T20:00:00+00:00",
-    "computed_at": "2026-12-08T20:14:53+00:00",
+    "as_of": "2026-12-09T05:00:00+00:00",
+    "computed_at": "2026-12-09T05:30:53+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
-    "value": 38.9,
-    "level": "CALM",
-    "level_color": "#3fb950",
-    "weighted_z": -0.668,
+    "value": 41.4,
+    "level": "WATCH",
+    "level_color": "#d29922",
+    "weighted_z": -0.519,
     "weight_coverage": 1.0
   }
 }
