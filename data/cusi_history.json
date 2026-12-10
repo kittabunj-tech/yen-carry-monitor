@@ -1,5 +1,5 @@
 {
-  "count": 800,
+  "count": 799,
   "levels": [
     {
       "name": "CALM",
@@ -24,18 +24,13 @@
   ],
   "history": [
     {
-      "date": "2023-11-10",
-      "value": 45.6,
-      "level": "WATCH"
-    },
-    {
       "date": "2023-11-13",
       "value": 42.8,
       "level": "WATCH"
     },
     {
       "date": "2023-11-14",
-      "value": 43.6,
+      "value": 42.8,
       "level": "WATCH"
     },
     {
@@ -50,7 +45,7 @@
     },
     {
       "date": "2023-11-17",
-      "value": 52.1,
+      "value": 49.5,
       "level": "WATCH"
     },
     {
@@ -69,13 +64,8 @@
       "level": "WATCH"
     },
     {
-      "date": "2023-11-23",
-      "value": 57.3,
-      "level": "WATCH"
-    },
-    {
       "date": "2023-11-24",
-      "value": 46.3,
+      "value": 46.2,
       "level": "WATCH"
     },
     {
@@ -85,7 +75,7 @@
     },
     {
       "date": "2023-11-28",
-      "value": 51.0,
+      "value": 46.0,
       "level": "WATCH"
     },
     {
@@ -4020,7 +4010,12 @@
     },
     {
       "date": "2026-12-09",
-      "value": 52.1,
+      "value": 53.6,
+      "level": "WATCH"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 52.7,
       "level": "WATCH"
     }
   ]
