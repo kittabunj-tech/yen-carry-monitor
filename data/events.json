@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T10:57:52+00:00",
+  "generated_at": "2026-12-12T12:24:52+00:00",
   "sources": {
-    "boj": "cache",
-    "fomc": "cache",
+    "boj": "scrape",
+    "fomc": "scrape",
     "jp_cpi": "rule+overrides"
   },
   "events": [
