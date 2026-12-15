@@ -24,18 +24,8 @@
   ],
   "history": [
     {
-      "date": "2023-11-14",
-      "value": 42.8,
-      "level": "WATCH"
-    },
-    {
-      "date": "2023-11-15",
-      "value": 46.3,
-      "level": "WATCH"
-    },
-    {
       "date": "2023-11-16",
-      "value": 45.3,
+      "value": 45.5,
       "level": "WATCH"
     },
     {
@@ -50,12 +40,12 @@
     },
     {
       "date": "2023-11-21",
-      "value": 59.4,
+      "value": 57.0,
       "level": "WATCH"
     },
     {
       "date": "2023-11-22",
-      "value": 55.8,
+      "value": 53.7,
       "level": "WATCH"
     },
     {
@@ -65,27 +55,27 @@
     },
     {
       "date": "2023-11-27",
-      "value": 44.8,
+      "value": 48.7,
       "level": "WATCH"
     },
     {
       "date": "2023-11-28",
-      "value": 46.0,
+      "value": 48.1,
       "level": "WATCH"
     },
     {
       "date": "2023-11-29",
-      "value": 50.2,
+      "value": 50.0,
       "level": "WATCH"
     },
     {
       "date": "2023-11-30",
-      "value": 55.7,
+      "value": 54.5,
       "level": "WATCH"
     },
     {
       "date": "2023-12-01",
-      "value": 54.8,
+      "value": 52.5,
       "level": "WATCH"
     },
     {
@@ -4015,7 +4005,17 @@
     },
     {
       "date": "2026-12-11",
-      "value": 56.6,
+      "value": 54.9,
+      "level": "WATCH"
+    },
+    {
+      "date": "2026-12-14",
+      "value": 51.9,
+      "level": "WATCH"
+    },
+    {
+      "date": "2026-12-15",
+      "value": 52.1,
       "level": "WATCH"
     }
   ]
