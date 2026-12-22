@@ -24,18 +24,8 @@
   ],
   "history": [
     {
-      "date": "2023-11-21",
-      "value": 58.6,
-      "level": "WATCH"
-    },
-    {
-      "date": "2023-11-22",
-      "value": 53.7,
-      "level": "WATCH"
-    },
-    {
       "date": "2023-11-24",
-      "value": 47.7,
+      "value": 48.9,
       "level": "WATCH"
     },
     {
@@ -50,12 +40,12 @@
     },
     {
       "date": "2023-11-29",
-      "value": 52.6,
+      "value": 49.8,
       "level": "WATCH"
     },
     {
       "date": "2023-11-30",
-      "value": 56.3,
+      "value": 53.0,
       "level": "WATCH"
     },
     {
@@ -65,32 +55,32 @@
     },
     {
       "date": "2023-12-04",
-      "value": 56.7,
-      "level": "WATCH"
+      "value": 60.7,
+      "level": "STRESS"
     },
     {
       "date": "2023-12-05",
-      "value": 54.6,
+      "value": 55.3,
       "level": "WATCH"
     },
     {
       "date": "2023-12-06",
-      "value": 53.1,
+      "value": 53.3,
       "level": "WATCH"
     },
     {
       "date": "2023-12-07",
-      "value": 56.5,
+      "value": 53.7,
       "level": "WATCH"
     },
     {
       "date": "2023-12-08",
-      "value": 67.8,
+      "value": 66.7,
       "level": "STRESS"
     },
     {
       "date": "2023-12-11",
-      "value": 62.9,
+      "value": 61.0,
       "level": "STRESS"
     },
     {
@@ -4015,7 +4005,17 @@
     },
     {
       "date": "2026-12-18",
-      "value": 43.3,
+      "value": 43.8,
+      "level": "WATCH"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 41.8,
+      "level": "WATCH"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 45.9,
       "level": "WATCH"
     }
   ]
