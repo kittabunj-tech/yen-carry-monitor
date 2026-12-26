@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:53:00+07:00",
+  "generated_at": "2026-12-26T10:14:57+07:00",
   "data_as_of": "2026-12-26T00:00:00",
   "schema_version": "1.0",
   "cusi": {
@@ -142,8 +142,8 @@
       "chg_5d_pct": -2.35
     },
     "btc": {
-      "last": 49544.88,
-      "chg_5d_pct": 6.76
+      "last": 49320.5,
+      "chg_5d_pct": 6.28
     },
     "ndx": {
       "last": 28003.51,
@@ -158,12 +158,17 @@
       "chg_5d_bps": null
     },
     "fx_implied": {
-      "iv_atm_1m_pct": 6.52,
-      "rr_25d_pct": -2.15,
+      "n_calls_used": 18,
+      "n_puts_used": 12,
+      "iv_atm_1m_pct": 6.68,
+      "rr_25d_pct": -2.2,
+      "rr_convention": "usdjpy (ติดลบ = hedge เยนแข็งแพง)",
+      "quality": "ok",
+      "source": "FXY_options_yahoo",
       "expiry": "2027-01-15",
-      "asof_date": "2026-12-25",
-      "source": "history_cache",
-      "quality": "cached"
+      "dte_days": 20,
+      "spot": 56.59,
+      "asof": "2026-12-26T03:14:57+00:00"
     }
   },
   "alerts": [],
@@ -230,8 +235,8 @@
       }
     ],
     "sources": {
-      "boj": "cache",
-      "fomc": "cache",
+      "boj": "scrape",
+      "fomc": "scrape",
       "jp_cpi": "rule+overrides"
     }
   },
@@ -240,19 +245,19 @@
       "jpy_momentum_1h": {
         "z": 0.568,
         "bar_time": "2026-12-25T08:00:00+00:00",
-        "age_hours": 18.9,
+        "age_hours": 19.2,
         "bars": 506
       },
       "vix_1h": {
         "z": -1.362,
         "bar_time": "2026-12-24T18:00:00+00:00",
-        "age_hours": 32.9,
+        "age_hours": 33.2,
         "bars": 283
       },
       "fx_vol_1h": {
         "z": -0.759,
         "bar_time": "2026-12-25T08:00:00+00:00",
-        "age_hours": 18.9,
+        "age_hours": 19.2,
         "bars": 506
       }
     },
@@ -263,7 +268,7 @@
       "fx_vol_1h": 0.22
     },
     "as_of": "2026-12-25T08:00:00+00:00",
-    "computed_at": "2026-12-26T02:53:00+00:00",
+    "computed_at": "2026-12-26T03:14:57+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
     "value": 44.0,

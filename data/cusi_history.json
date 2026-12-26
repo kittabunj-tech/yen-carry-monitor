@@ -1,5 +1,5 @@
 {
-  "count": 800,
+  "count": 799,
   "levels": [
     {
       "name": "CALM",
@@ -4016,11 +4016,6 @@
     {
       "date": "2026-12-24",
       "value": 42.6,
-      "level": "WATCH"
-    },
-    {
-      "date": "2026-12-25",
-      "value": 43.8,
       "level": "WATCH"
     }
   ]
