@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T23:16:10+07:00",
+  "generated_at": "2027-01-01T05:36:12+07:00",
   "data_as_of": "2026-12-31T00:00:00",
   "schema_version": "1.0",
   "cusi": {
-    "value": 40.1,
+    "value": 43.1,
     "level": "WATCH",
     "level_color": "#d29922",
     "level_emoji": "🟡",
-    "change_1d": -3.7,
+    "change_1d": -0.6,
     "as_of": "2026-12-31",
     "weights": {
       "jpy_momentum": 0.2,
@@ -22,60 +22,66 @@
     },
     "components": {
       "move": {
-        "z": 1.01,
+        "z": 1.487,
         "weight": 0.05,
-        "contribution": 0.0505,
-        "share_pct": 8.7
+        "contribution": 0.0744,
+        "share_pct": 12.6
+      },
+      "vix": {
+        "z": 0.16,
+        "weight": 0.15,
+        "contribution": 0.024,
+        "share_pct": 4.1
       },
       "mxnjpy_drawdown": {
-        "z": -0.391,
+        "z": -0.289,
         "weight": 0.05,
-        "contribution": -0.0196,
-        "share_pct": 3.4
+        "contribution": -0.0144,
+        "share_pct": 2.4
+      },
+      "audjpy_drawdown": {
+        "z": -0.312,
+        "weight": 0.15,
+        "contribution": -0.0468,
+        "share_pct": 7.9
       },
       "cot_positioning": {
         "z": -0.549,
         "weight": 0.1,
         "contribution": -0.0549,
-        "share_pct": 9.5
-      },
-      "audjpy_drawdown": {
-        "z": -0.542,
-        "weight": 0.15,
-        "contribution": -0.0813,
-        "share_pct": 14.0
+        "share_pct": 9.3
       },
       "fx_realized_vol": {
-        "z": -0.902,
+        "z": -0.899,
         "weight": 0.1,
-        "contribution": -0.0902,
-        "share_pct": 15.6
+        "contribution": -0.0899,
+        "share_pct": 15.2
       },
       "jpy_momentum": {
-        "z": -0.605,
+        "z": -0.567,
         "weight": 0.2,
-        "contribution": -0.1211,
-        "share_pct": 20.9
+        "contribution": -0.1134,
+        "share_pct": 19.2
       },
       "spread_compression": {
-        "z": -1.073,
+        "z": -1.155,
         "weight": 0.15,
-        "contribution": -0.161,
-        "share_pct": 27.8
+        "contribution": -0.1732,
+        "share_pct": 29.3
       }
     }
   },
   "indicators": {
     "usdjpy": {
-      "last": 162.82,
-      "chg_1d_pct": 0.05,
-      "chg_5d_pct": 0.75,
-      "z_5d": 0.61
+      "last": 162.75,
+      "chg_1d_pct": 0.01,
+      "chg_5d_pct": 0.71,
+      "z_5d": 0.57
     },
     "audjpy": {
-      "last": 105.701,
-      "chg_1d_pct": 0.01,
-      "dd_from_20d_high_pct": -0.8
+      "last": 105.39,
+      "chg_1d_pct": -0.28,
+      "dd_from_20d_high_pct": -1.09
     },
     "jgb10y": {
       "last": 2.765,
@@ -83,35 +89,35 @@
       "source": "MOF"
     },
     "us10y": {
-      "last": 5.189,
-      "chg_5d_bps": 16.1
+      "last": 5.2,
+      "chg_5d_bps": 17.2
     },
     "spread_us_jp": {
-      "last": 2.424,
-      "chg_20d_bps": 15.8,
-      "z": 2.74
+      "last": 2.435,
+      "chg_20d_bps": 16.9,
+      "z": 2.81
     },
     "vix": {
-      "last": 16.82,
-      "chg_5d": -0.53,
-      "percentile_3y": 52.5
+      "last": 17.69,
+      "chg_5d": 2.01,
+      "percentile_3y": 62.7
     },
     "move": {
-      "last": 93.55
+      "last": 100.29
     },
     "fx_vol": {
-      "realized_10d": 3.3,
-      "atr_pct_14": 0.47,
-      "vol_of_vol": 0.56,
-      "percentile_3y": 8.3
+      "realized_10d": 3.31,
+      "atr_pct_14": 0.48,
+      "vol_of_vol": 0.55,
+      "percentile_3y": 8.5
     },
     "nikkei": {
       "last": 61060.46,
       "chg_5d_pct": 1.44
     },
     "mxnjpy": {
-      "last": 8.114,
-      "dd_from_20d_high_pct": -1.13
+      "last": 8.097,
+      "dd_from_20d_high_pct": -1.34
     },
     "cot_jpy": {
       "net_position": 17512,
@@ -122,24 +128,24 @@
       "available_from": "2026-12-24"
     },
     "dxy": {
-      "last": 107.201,
-      "chg_5d_pct": 0.78
+      "last": 107.461,
+      "chg_5d_pct": 1.03
     },
     "gold": {
-      "last": 3581.8,
-      "chg_5d_pct": -1.02
+      "last": 3588.9,
+      "chg_5d_pct": -0.82
     },
     "btc": {
-      "last": 49463.48,
-      "chg_5d_pct": 0.34
+      "last": 49474.9,
+      "chg_5d_pct": 0.36
     },
     "ndx": {
-      "last": 27164.7,
-      "chg_5d_pct": -2.51
+      "last": 27264.36,
+      "chg_5d_pct": -2.16
     },
     "spx": {
-      "last": 7251.72,
-      "chg_5d_pct": -1.72
+      "last": 7265.61,
+      "chg_5d_pct": -1.53
     },
     "us2y": {
       "last": 4.82,
@@ -160,8 +166,7 @@
     "jgb_is_proxy": false,
     "missing": [],
     "stale": [
-      "us2y",
-      "vix"
+      "us2y"
     ],
     "tickers_ok": 13,
     "tickers_total": 13,
@@ -227,21 +232,21 @@
   "cusi_lite": {
     "components": {
       "jpy_momentum_1h": {
-        "z": -0.849,
-        "bar_time": "2026-12-31T16:00:00+00:00",
-        "age_hours": 0.3,
+        "z": -0.755,
+        "bar_time": "2026-12-31T22:00:00+00:00",
+        "age_hours": 0.6,
         "bars": 532
       },
       "vix_1h": {
-        "z": 0.347,
-        "bar_time": "2026-12-31T16:00:00+00:00",
-        "age_hours": 0.3,
-        "bars": 306
+        "z": 0.124,
+        "bar_time": "2026-12-31T21:00:00+00:00",
+        "age_hours": 1.6,
+        "bars": 305
       },
       "fx_vol_1h": {
-        "z": -0.88,
-        "bar_time": "2026-12-31T16:00:00+00:00",
-        "age_hours": 0.3,
+        "z": -0.515,
+        "bar_time": "2026-12-31T22:00:00+00:00",
+        "age_hours": 0.6,
         "bars": 532
       }
     },
@@ -251,14 +256,14 @@
       "vix_1h": 0.33,
       "fx_vol_1h": 0.22
     },
-    "as_of": "2026-12-31T16:00:00+00:00",
-    "computed_at": "2026-12-31T16:16:10+00:00",
+    "as_of": "2026-12-31T22:00:00+00:00",
+    "computed_at": "2026-12-31T22:36:12+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
-    "value": 42.3,
+    "value": 43.1,
     "level": "WATCH",
     "level_color": "#d29922",
-    "weighted_z": -0.461,
+    "weighted_z": -0.412,
     "weight_coverage": 1.0
   }
 }
