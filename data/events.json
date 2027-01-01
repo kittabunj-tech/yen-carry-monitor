@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:36:12+00:00",
+  "generated_at": "2027-01-01T03:42:51+00:00",
   "sources": {
     "boj": "cache",
     "fomc": "cache",
@@ -21,14 +21,6 @@
       "date": "2026-12-18",
       "approx": false,
       "source": "boj"
-    },
-    {
-      "type": "jp_cpi",
-      "label": "Japan CPI (national)",
-      "start_date": "2026-12-18",
-      "date": "2026-12-18",
-      "approx": true,
-      "source": "rule:third_friday"
     },
     {
       "type": "jp_cpi",
@@ -139,6 +131,14 @@
       "label": "Japan CPI (national)",
       "start_date": "2027-06-18",
       "date": "2027-06-18",
+      "approx": true,
+      "source": "rule:third_friday"
+    },
+    {
+      "type": "jp_cpi",
+      "label": "Japan CPI (national)",
+      "start_date": "2027-07-16",
+      "date": "2027-07-16",
       "approx": true,
       "source": "rule:third_friday"
     },
