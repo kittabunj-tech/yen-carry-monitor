@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:54:52+07:00",
+  "generated_at": "2027-01-02T10:36:57+07:00",
   "data_as_of": "2027-01-02T00:00:00",
   "schema_version": "1.0",
   "cusi": {
@@ -136,8 +136,8 @@
       "chg_5d_pct": -0.61
     },
     "btc": {
-      "last": 47105.78,
-      "chg_5d_pct": -4.33
+      "last": 47264.59,
+      "chg_5d_pct": -4.01
     },
     "ndx": {
       "last": 27264.36,
@@ -166,6 +166,7 @@
     "jgb_is_proxy": false,
     "missing": [],
     "stale": [
+      "nikkei",
       "us2y"
     ],
     "tickers_ok": 13,
@@ -224,8 +225,8 @@
       }
     ],
     "sources": {
-      "boj": "cache",
-      "fomc": "cache",
+      "boj": "scrape",
+      "fomc": "scrape",
       "jp_cpi": "rule+overrides"
     }
   },
@@ -234,19 +235,19 @@
       "jpy_momentum_1h": {
         "z": 0.973,
         "bar_time": "2027-01-01T21:00:00+00:00",
-        "age_hours": 4.9,
+        "age_hours": 6.6,
         "bars": 524
       },
       "vix_1h": {
         "z": 0.124,
         "bar_time": "2026-12-31T21:00:00+00:00",
-        "age_hours": 28.9,
+        "age_hours": 30.6,
         "bars": 291
       },
       "fx_vol_1h": {
         "z": -0.216,
         "bar_time": "2027-01-01T21:00:00+00:00",
-        "age_hours": 4.9,
+        "age_hours": 6.6,
         "bars": 524
       }
     },
@@ -257,7 +258,7 @@
       "fx_vol_1h": 0.22
     },
     "as_of": "2027-01-01T21:00:00+00:00",
-    "computed_at": "2027-01-02T01:54:52+00:00",
+    "computed_at": "2027-01-02T03:36:57+00:00",
     "note": "1h bars · 3 components (jpy momentum / vix / fx vol)",
     "available": true,
     "value": 57.2,
